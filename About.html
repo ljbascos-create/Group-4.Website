@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Binalonan</title>
+
+  <style>
+   li a {
+    display: block;
+    padding: 10px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #222;
+}
+
+header {
+    background: #f3efe6;
+    padding: 15px 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+}
+
+.login-btn {
+    background: #1f6f5d;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 20px;
+    border: none;
+    }
+
+    .about-section {
+      width: 90%;
+      max-width: 1200px;
+      margin: 40px auto;
+    }
+
+    .about-title {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .about-title h1 {
+      font-size: 2.5rem;
+      color: #1f6f5d;
+      margin-bottom: 10px;
+    }
+
+    .about-title p {
+      font-size: 1rem;
+      color: #555;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: transparent;
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 20px;
+      display: block;
+    }
+
+    .card-title {
+      background: #0f8a9d;
+      color: white;
+      text-align: center;
+      font-weight: bold;
+      padding: 16px 20px;
+      border-radius: 22px;
+      margin: 18px auto 15px;
+      width: 88%;
+      font-size: 1.2rem;
+    }
+
+    .card p {
+      font-size: 1rem;
+      color: #333;
+      padding: 0 10px;
+      text-align: justify;
+    }
+
+    footer {
+      background: #1f6f5d;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .about-title h1 {
+        font-size: 2rem;
+      }
+
+      .card img {
+        height: 180px;
+      }
+
+      .card-title {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h2>Binalonan Ang Galing!</h2>
+      <ul>
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="Attrations.html">Attraction</a></li>
+        <li><a href="About.html">About</a></li>
+      </ul>
+      <a href="Profile.html">Profile</a>
+       <a href="Login.html" class="login-btn">Login</a>
+    </nav>
+  </header>
+
+  <section class="about-section">
+    <div class="about-title">
+      <h1>About Binalonan</h1>
+      <p>Learn more about the beauty, culture, food, and experiences in Binalonan.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <img src="484069287_3161454654001847_9104797913856368767_n.jpg" alt="Hidden Jewel of Binalonan">
+        <div class="card-title">Binalonan, the Hidden Jewel of the Crossroads</div>
+        <p>
+          Binalonan is a peaceful and progressive municipality in Pangasinan known for its charm,
+          culture, and welcoming people. Though simple at first glance, the town offers meaningful
+          experiences, rich traditions, and beautiful places waiting to be discovered.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="Binalongganisa-1080x675.jpg" alt="Binalongganisa">
+        <div class="card-title">Binalongganisa: A Special Treat You Should Taste in Binalonan</div>
+        <p>
+          One of the pride of Binalonan is its delicious local longganisa. This flavorful delicacy
+          reflects the town’s love for good food and local tradition. Visitors should never miss the
+          chance to taste this signature specialty.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="Recreation.jpg" alt="Para sa Bayan">
+        <div class="card-title">#ParaSaBayan Dream Coming True</div>
+        <p>
+          Binalonan continues to grow through the dedication of its people and leaders. The town’s
+          vision for community development, public service, and youth empowerment makes it a place
+          where dreams and opportunities come together.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="172069611_2015550535258937_1034054323626520281_n.jpg" alt="Things to Do in Binalonan">
+        <div class="card-title">Things to Do in Binalonan</div>
+        <p>
+          From local attractions to exciting outdoor activities, Binalonan has something for everyone.
+          Whether you enjoy sightseeing, learning local history, or simply relaxing, the town gives
+          visitors memorable moments to enjoy.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="WhereToStay.jpg" alt="Places to Stay in Binalonan">
+        <div class="card-title">Places to Stay in Binalonan</div>
+        <p>
+          Binalonan offers comfortable places where visitors can relax and stay during their trip.
+          Whether for a short visit or a longer vacation, guests can enjoy convenient and peaceful
+          accommodations in town.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="Barkada-foodtrip.jpg" alt="Where to Eat in Binalonan">
+        <div class="card-title">Where to Eat in Binalonan</div>
+        <p>
+          Food lovers will enjoy the variety of restaurants, local eateries, and cafés in Binalonan.
+          From local dishes to casual dining spots, the town has many places where families and
+          travelers can enjoy good meals.
+        </p>
+      </div>
+    <div class="card">
+  <img src="57289443_1332491090231555_4387772768943341568_n.jpg" alt="Religious Places to Visit">
+  <div class="card-title">Religious Places to Visit</div>
+  <p>
+    Binalonan embraces religious diversity. The town welcomes people of various faiths. As part of their core values, Maka-Diyos, Marunong and Malinis, the town pushes for a pious and inclusive. Binalonan have spaces for people to openly profess their faith.
+  </p>
+</div>
+
+<div class="card">
+  <img src="IMG_2315.jpg" alt="Culture & Recreation">
+  <div class="card-title">Culture & Recreation</div>
+  <p>
+    Serving as a bastion of the past and threshold of the future, Binalonan is a vantage where young and veteran artists can use and harness their skills to express their sense of creativity and patriotism.
+  </p>
+</div>
+
+<div class="card">
+  <img src="BIN_5150.jpg" alt="Education">
+  <div class="card-title">Education</div>
+  <p>
+   True to its vision in becoming the next “University Town”, Binalonan now houses a number of universities and colleges that offer excellent higher education in different academic fields.
+  </p>
+</div>
+
+<div class="card">
+  <img src="Tourism-explore.jpg" alt="Tourism">
+  <div class="card-title">Tourism</div>
+  <p>
+   Considered to be the gateway of different tourist attractions in the north, Binalonan has always just been part of the journey of tourists driving their ways to either Manaoag, Baguio, La Union, etc. The municipality may not have been blessed with natural attractions such as beaches, lakes, or mountains, this small town in the north of Luzon, together with the Binalonians, is striving to become another tourist destination that people will surely enjoy visiting.
+  </p>
+</div>
+
+  </section>
+
+  <footer>
+    <p>© 2026 Binalonan Ang Galing</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attractions - Binalonan</title>
+
+<style>
+li a {
+    display: block;
+    padding: 10px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #222;
+}
+
+header {
+    background: #f3efe6;
+    padding: 15px 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+}
+
+.login-btn {
+    background: #1f6f5d;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 20px;
+    border: none;
+}
+
+.hero {
+    height: 40vh;
+    background: url('pni-tourism.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+}
+
+.hero h1 {
+    position: relative;
+    z-index: 2;
+    font-size: 2.5rem;
+}
+
+.attractions {
+    width: 85%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.card {
+    display: flex;
+    gap: 20px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card img,
+.card video {
+    width: 40%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* TEXT */
+.card-content {
+    padding: 20px;
+    flex: 1;
+}
+
+.card-content h2 {
+    margin-bottom: 10px;
+    color: #1f6f5d;
+}
+
+.card-content p {
+    line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+    background: #1f6f5d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>Binalonan Ang Galing!</h2>
+        <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="Attrations.html">Attraction</a></li>
+            <li><a href="About.html">About</a></li>
+        </ul>
+        <a href="Profile.html">Profile</a>
+         <a href="Login.html" class="login-btn">Login</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Explore Binalonan Attractions</h1>
+</section>
+
+<section class="attractions">
+
+    <div class="card">
+        <img src="Thanksgiving-Mass.png" alt="Sto Nino Church">
+        <div class="card-content">
+            <h2>Sto. Niño Church</h2>
+            <p>
+                One of the oldest landmarks in Binalonan, built in 1841. 
+                It reflects the town’s rich history and deep religious culture.
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="153981174_883641022206554_198435523602011852_n.jpg" alt="Acacia Trees">
+        <div class="card-content">
+            <h2>Century-Old Acacia Trees</h2>
+            <p>
+                These iconic trees line the streets of Binalonan and are known 
+                for their beauty and historical value.
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <video autoplay muted loop>
+            <source src="AQNekLkVxsfxooS47G0v4xsnyIkF__0vq3tIJk51IFgvBlMizRXlUeXEhF87U5MGZuw5tBIBmjKgd-6TmaKvE78wTUmo4_BcfjFDPKq86w.mp4" type="video/mp4">
+        </video>
+        <div class="card-content">
+            <h2>Binalonan Town Tour</h2>
+            <p>
+                A glimpse of the beauty and daily life in Binalonan through this short video tour.
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="maxresdefault.jpg" alt="Town Plaza">
+        <div class="card-content">
+            <h2>Binalonan Plaza</h2>
+            <p>
+                A relaxing place where locals gather. Perfect for leisure, events, and community bonding.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Binalonan Ang Galing</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profiles - Binalonan</title>
+
+  <style>
+   li a {
+    display: block;
+    padding: 10px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #222;
+}
+
+header {
+    background: #f3efe6;
+    padding: 15px 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+}
+
+.login-btn {
+    background: #1f6f5d;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 20px;
+    border: none;
+}
+
+    .profile-section {
+      width: 90%;
+      max-width: 1200px;
+      margin: 40px auto;
+      text-align: center;
+    }
+
+    .profile-section h1 {
+      color: #1f6f5d;
+      margin-bottom: 30px;
+    }
+
+    .profiles {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    @media (max-width: 900px) {
+      .profiles {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .profiles {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      height: 330px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      object-fit: cover;
+    }
+
+    .simple-group {
+      margin-top: 40px;
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .main-profile img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .main-image img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin: 15px 0;
+    }
+
+    .simple-members {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+
+    .simple-members .member {
+      margin: 10px;
+    }
+
+    .simple-members h4 {
+      color: #1f6f5d;
+    }
+
+    .simple-members p {
+      font-size: 13px;
+      color: #555;
+    }
+
+    footer {
+      background: #1f6f5d;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <h2>Binalonan Ang Galing!</h2>
+    <ul>
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="Attrations.html">Attraction</a></li>
+      <li><a href="About.html">About</a></li>
+    </ul>
+    <a href="Profile.html">Profile</a>
+     <a href="Login.html" class="login-btn">Login</a>
+  </nav>
+</header>
+
+<section class="profile-section">
+  <h1>Meet Our Team</h1>
+
+  <div class="profiles">
+
+     <div class="card">
+      <img src="641163695_926721700009550_1547725872160425609_n.jpg">
+      <h3>Lj Bascos</h3>
+      <p>PROJECT MANAGER</p>
+    </div>
+
+    <div class="card">
+      <img src="675189929_2535593313527125_5901472893366657443_n.jpg">
+      <h3>Karla Cassandra Saring</h3>
+      <p>UI/UX DESIGNER</p>
+    </div>
+
+    <div class="card">
+      <img src="675256107_944729081644487_93665563347461789_n.jpg">
+      <h3>Tristan Costales</h3>
+      <p>HTML DEVELOPER</p>
+    </div>
+
+    <div class="card">
+      <img src="672202276_1886623372051034_6792030079881625540_n.jpg">
+      <h3>Rodolfo Jose Tumamao</h3>
+      <p>JAVASCRIPT DEVELOPER</p>
+    </div>
+
+
+    <div class="card">
+      <img src="671834023_935994782681519_1773211088280803962_n.jpg">
+      <h3>Rexter Pascual</h3>
+      <p>CONTENT CREATOR</p>
+    </div>
+
+    <div class="card">
+      <img src="670686853_1872651793400693_8784387652119085360_n.jpg">
+      <h3>Dave Christian Cabrillos</h3>
+      <p>TESTER/DEBUGGER</p>
+    </div>
+
+  </div>
+
+  <div class="simple-group">
+
+    <div class="main-profile">
+    
+      <h3>Combination of Power</h3>
+    </div>
+
+    <div class="main-image">
+      <img src="670123096_1284998650268987_4330643019569581724_n.jpg">
+    </div>
+
+    <div class="simple-members">
+      <div class="member">
+        <h4>Cyruz Prado</h4>
+        <p>CSS DESIGNER</p>
+      </div>
+
+      <div class="member">
+        <h4>Francis Garde</h4>
+        <p>CSS DESIGNER</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Binalonan Ang Galing</p>
+</footer>
+
+</body>
+</html>
